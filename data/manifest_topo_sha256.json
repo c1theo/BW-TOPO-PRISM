@@ -1,0 +1,17 @@
+{
+  "file": "data/topo_180_tasks.json",
+  "bytes": 45372,
+  "sha256": "77b24837f8062d3dd9653d37dcc6e44472566c89d2503fe9595f978bb10c2a66",
+  "n_domains": 6,
+  "n_tiers": 3,
+  "n_tasks_per_tier": 10,
+  "n_total_tasks": 180,
+  "domains": [
+    "MBB_Cantilever",
+    "LBracket_StressConstrained",
+    "Thermal_HeatSink_2D",
+    "Compliant_ForceInverter",
+    "Vibration_Eigenfreq_Max",
+    "MultiLoad_BridgeArch"
+  ]
+}

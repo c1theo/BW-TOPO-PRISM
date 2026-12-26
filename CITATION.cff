@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "BW-TOPO-PRISM: Exact-Adjoint Helmholtz-MMA and Closed-Form Morphological Three-Field Robust Topology Optimization Across Six Multi-Physics Engineering Domains"
+message: "If you use this benchmark or codebase, please cite this work."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd"
+repository-code: "https://github.com/c1theo/BW-TOPO-PRISM"
+url: "https://bespokeworks.ai"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-26"
